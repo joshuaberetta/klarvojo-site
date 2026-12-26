@@ -64,6 +64,13 @@ h1:has(.rest):not(.typing)::after { display: none; }
 .clear { fill: var(--accent); }
 @keyframes draw { from { clip-path: inset(0 100% 0 0); } to { clip-path: inset(0); } }
 
+.pause { display: block; margin: 0 12px 0 auto; padding: 12px 8px; border: 0; background: none; color: var(--dim); font: inherit; font-size: 13px; cursor: pointer; }
+.pause:hover { color: var(--accent); }
+[hidden] { display: none !important; }
+
+/* Faint ASCII water behind everything (motion.js) */
+.water { position: fixed; inset: 0; z-index: -1; width: 100%; height: 100%; pointer-events: none; }
+
 /* Sections */
 section { padding-top: 56px; padding-bottom: 56px; }
 .offers { display: grid; gap: 30px; margin-top: 30px; }
@@ -73,7 +80,7 @@ section { padding-top: 56px; padding-bottom: 56px; }
 .steps { display: grid; gap: 14px; margin: 16px 0 0; padding: 0; list-style-position: inside; }
 .steps li::marker { color: var(--accent); font-weight: 700; }
 
-.band { background: var(--panel); border-block: 1px solid var(--rule); }
+.band { background: rgb(31 34 41 / .82); border-block: 1px solid var(--rule); }
 .band .ask { background: #272B32; }
 .app { display: grid; gap: 30px; margin-top: 26px; }
 .app h3 { font-size: 22px; color: var(--accent); }
