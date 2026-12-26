@@ -61,7 +61,7 @@
     water.height = innerHeight * ratio;
     ctx.scale(ratio, ratio);
     ctx.font = '14px "IBM Plex Mono", monospace';
-    ctx.fillStyle = "#2B3038";
+    ctx.fillStyle = getComputedStyle(document.documentElement).getPropertyValue("--water").trim();
   }
   function drawWater(t) {
     const top = scrollY * 0.35;
@@ -112,10 +112,12 @@
   document.body.prepend(water);
   picture.after(button);
   resize();
-  addEventListener("resize", () => {
+  const redraw = () => {
     resize();
     drawWater(t);
-  });
+  };
+  addEventListener("resize", redraw);
+  matchMedia("(prefers-color-scheme: light)").addEventListener("change", redraw);
   let queued = false;
   addEventListener("scroll", () => {
     if (queued || water.hidden) return;
