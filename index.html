@@ -12,7 +12,8 @@
 <meta property="og:description" content="A small studio for AI consulting and my own apps.">
 <meta property="og:image" content="https://klarvojo.com/img/share.png">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#16181D">
+<meta name="theme-color" content="#16181D" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#F5EFE1" media="(prefers-color-scheme: light)">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="preload" href="fonts/ibm-plex-mono-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
@@ -108,13 +109,29 @@
           <h3>Place finder</h3>
           <p>Turns written place names into points on a map, with the official area codes added.</p>
         </div>
+        <div>
+          <h3>Help chat</h3>
+          <p>Answers people’s questions from an organisation’s own help pages, in three languages. In testing now.</p>
+        </div>
+        <div>
+          <h3>AI connectors</h3>
+          <p>Let an AI assistant such as Claude work inside other software, so you can ask for what you need in plain words. I’ve made them for surveys and for Vagemo.</p>
+        </div>
+        <div>
+          <h3>Meeting Recorder</h3>
+          <p>A Mac app that records your calls and can write out who said what. The transcript is made on your own Mac. <a href="https://github.com/joshuaberetta/meeting-recorder">See Meeting Recorder</a></p>
+        </div>
       </div>
+      <p class="next">I also work with open AI models that run on your own computers, even offline, and with models trained further for one particular job.</p>
     </div>
   </section>
 
   <section id="about" class="wrap about">
     <p class="ask">Who would I be working with?</p>
-    <img class="face" src="img/josh.png" width="32" height="32" alt="Josh Beretta, drawn in large pixels">
+    <picture class="face">
+      <source media="(prefers-color-scheme: light)" srcset="img/josh-light.png">
+      <img src="img/josh.png" width="32" height="32" alt="Josh Beretta, drawn in large pixels">
+    </picture>
     <div>
       <h2>One person, and a name that means “clear way”</h2>
       <p>Klarvojo is Esperanto: <em>klara</em>, clear, and <em>vojo</em>, way. You say it klahr-VOH-yo.</p>
