@@ -138,6 +138,7 @@ footer { padding-top: 56px; border-top: 1px solid var(--rule); }
   .way { height: 280px; }
   section { padding-top: 80px; padding-bottom: 80px; }
   .offers { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 40px; margin-top: 36px; }
+  .offers .wide { grid-column: span 2; }
   .steps { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 40px; }
   .about { display: grid; grid-template-columns: 256px minmax(0, 1fr); gap: 14px 56px; }
   .about .ask { grid-column: 1 / -1; }
