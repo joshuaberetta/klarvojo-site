@@ -71,13 +71,14 @@ img { display: block; width: 100%; height: auto; }
 }
 h1:not(.typing)::after { margin-left: .2em; margin-right: -.78em; animation: blink 1.1s steps(1) infinite; }
 h1:has(.rest):not(.typing)::after { display: none; }
+.paused h1::after { animation: none !important; }
 @keyframes blink { 50% { opacity: 0; } }
 
 /* First screen */
 .hero { overflow: hidden; }
 .hero nav { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 0 14px; padding-top: 10px; padding-bottom: 10px; }
 .brand { padding: 9px 0; font-size: 18px; font-weight: 700; color: var(--fg); text-decoration: none; }
-.links { display: flex; gap: 16px; }
+.links { display: flex; gap: 10px; }
 .links a { padding: 12px 0; font-size: 14px; color: var(--dim); text-decoration: none; }
 .links a:hover { color: var(--accent); }
 .intro { padding-top: 28px; }
@@ -125,7 +126,7 @@ footer { padding-top: 56px; border-top: 1px solid var(--rule); }
 .bar { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0 24px; max-width: none; margin-top: 56px; padding: 6px 20px; background: var(--bar); color: var(--bar-fg); font-size: 14px; }
 
 /* The smallest phones: Contact is one tap away in the button below. */
-@media (max-width: 350px) {
+@media (max-width: 374px) {
   .links a[href="#contact"] { display: none; }
 }
 @media (min-width: 800px) {
@@ -139,7 +140,7 @@ footer { padding-top: 56px; border-top: 1px solid var(--rule); }
   section { padding-top: 80px; padding-bottom: 80px; }
   .offers { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 40px; margin-top: 36px; }
   .offers .wide { grid-column: span 2; }
-  .steps { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 40px; }
+  .steps { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px 40px; }
   .about { display: grid; grid-template-columns: 256px minmax(0, 1fr); gap: 14px 56px; }
   .about .ask { grid-column: 1 / -1; }
   .face { width: 256px; }
@@ -148,6 +149,7 @@ footer { padding-top: 56px; border-top: 1px solid var(--rule); }
   .bar { margin-top: 80px; padding-inline: 32px; }
 }
 @media (min-width: 1000px) {
+  .steps { grid-template-columns: repeat(4, minmax(0, 1fr)); }
   .app { grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 48px; align-items: center; }
 }
 @media (prefers-reduced-motion: reduce) {

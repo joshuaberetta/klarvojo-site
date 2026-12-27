@@ -106,6 +106,7 @@
   }
   button.addEventListener("click", () => {
     paused = !paused;
+    document.documentElement.classList.toggle("paused", paused); // the blinking cursor too
     update();
   });
 
